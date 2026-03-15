@@ -1,0 +1,35 @@
+node_modules/
+dist/
+.turbo/
+
+# Data files (downloaded contracts, XLSX, JSON — up to 3.5GB)
+data/raw/
+apps/api/data/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Next.js
+apps/web/.next/
+apps/web/out/
+next-env.d.ts
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code
+.claude/
+
+# Logs
+*.log
+
+# Lock files (bun)
+bun.lock
+bun.lockb

@@ -1,0 +1,45 @@
+{
+  "name": "@gov/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/main.ts",
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "db:migrate": "tsx src/db/migrate.ts",
+    "db:migrate:create": "tsx src/db/create-migration.ts",
+    "workers": "tsx src/workers/index.ts",
+    "scheduler": "tsx src/scheduler/cron.ts",
+    "ingest": "tsx src/scripts/run-ingestion.ts",
+    "ingest:year": "tsx src/scripts/run-ingestion.ts --",
+    "ingest:dgo": "tsx src/scripts/run-dgo-ingestion.ts",
+    "ingest:eurostat": "tsx src/scripts/run-eurostat-ingestion.ts",
+    "ingest:seo": "tsx src/scripts/run-seo-ingestion.ts"
+  },
+  "dependencies": {
+    "@fastify/cors": "^10",
+    "@fastify/rate-limit": "^10",
+    "@gov/shared-types": "*",
+    "bullmq": "^5",
+    "csv-parse": "^5",
+    "dotenv": "^16",
+    "fastify": "^5",
+    "kysely": "^0.27",
+    "node-cron": "^3",
+    "pdf-parse": "^1.1",
+    "pg": "^8",
+    "pg-copy-streams": "^6",
+    "pino": "^9",
+    "pino-pretty": "^13",
+    "xlsx": "^0.18",
+    "zod": "^3"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/node-cron": "^3.0.11",
+    "@types/pg": "^8",
+    "tsx": "^4",
+    "typescript": "^5.7"
+  }
+}
